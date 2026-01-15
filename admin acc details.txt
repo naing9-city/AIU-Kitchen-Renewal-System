@@ -1,0 +1,6 @@
+Demo Credentials:
+
+Student: student@student.aiu.edu.my / password123
+
+Admin: admin@aiu.edu.my / admin123
+
